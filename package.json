@@ -1,0 +1,8 @@
+{
+  "name": "widevine-api",
+  "version": "1.0.0",
+  "private": true,
+  "dependencies": {
+    "widevine": "^1.0.0"
+  }
+}
