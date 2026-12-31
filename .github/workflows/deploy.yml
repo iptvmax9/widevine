@@ -13,9 +13,8 @@ jobs:
       - uses: actions/setup-node@v4
         with:
           node-version: 22
-          cache: npm
-      - run: npm ci
+      - run: npm install
       - run: npx wrangler deploy
         env:
-          CLOUDFLARE_API_TOKEN: "cfut_IGXcnaw02huFSpbizQbXVz0xy7Ofo5Qe2SxGOCZ9d2789"
+          CLOUDFLARE_API_TOKEN: "cfut_IGXcnaw02huFSpbizQbXVz0xy7Ofo5Qe2SxGOCZ9d278903c"
           CLOUDFLARE_ACCOUNT_ID: "02913a8d1c900444141e071d162ce4b2"
